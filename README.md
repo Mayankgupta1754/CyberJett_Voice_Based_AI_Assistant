@@ -31,4 +31,12 @@ It is designed as a lightweight, customizable, and offline-capable alternative t
 ---
 
 ## 📂 Project Structure
-
+CyberJett_Voice_Based_AI_Assistant/
+│── main.py # Main assistant script (voice, NLP, automation, Arduino control)
+│── model_train.py # Trains ANN model on intents.json
+│── model_test.py # CLI testing of trained model
+│── intents.json # Intents dataset (patterns + responses)
+│── chat_model.h5 # Trained ANN model
+│── tokenizer.pkl # Tokenizer for text preprocessing
+│── label_encoder.pkl # Label encoder for intent classification
+│── Cyberjett.ino # Arduino sketch (LED, buzzer, servo control)
